@@ -1,0 +1,7 @@
+{
+  "name": "career-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI Career Copilot — resume analyser for internships and fresher roles (Gemini API, server-side key)"
+}
